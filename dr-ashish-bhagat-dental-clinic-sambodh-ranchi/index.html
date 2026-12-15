@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr Ashish Bhagat Dental Clinic (Sambodhi Dental) Ranchi | Smart Dental Care, Ranchi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .chat-scroll::-webkit-scrollbar { width: 4px; }
+    .chat-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 pb-20 font-sans antialiased"
+  data-name="Dr Ashish Bhagat Dental Clinic (Sambodhi Dental) Ranchi" data-phone="917901369999" data-city="Ranchi" data-address="Dr Ashish Bhagat Dental Clinic (Sambodhi Dental) Ranchi, Sahay Tower, Kutchery Rd, near Raj residency, beside Dr. Ajit Sahay, Ahirtoli, Ranchi, Jharkhand 834001">
+
+  <div class="bg-teal-900 text-teal-50 text-xs text-center py-2 px-3">
+    Interactive Smart Clinic Concept by <strong>WebCraft Pro</strong> • Try the 24/7 AI Receptionist below
+  </div>
+
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+      <div class="min-w-0">
+        <h1 class="font-bold text-slate-900 text-base sm:text-lg truncate">Dr Ashish Bhagat Dental Clinic (Sambodhi Dental) Ranchi</h1>
+        <p class="text-xs text-teal-700 flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          AI Booking Desk Active • Ranchi
+        </p>
+      </div>
+      <a href="tel:+917901369999" class="shrink-0 bg-teal-700 hover:bg-teal-800 text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg">
+        Call Clinic
+      </a>
+    </div>
+  </header>
+
+  <section class="bg-gradient-to-b from-teal-50 via-white to-slate-50 pt-6 pb-6 px-4">
+    <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+      <div>
+        <span class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+          Trusted Dental Care in Ranchi
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
+          Painless Dentistry &amp; Instant 24/7 Appointment Booking
+        </h2>
+        <p class="mt-3 text-slate-600 text-sm">
+          Advanced Root Canal, Braces, Implants &amp; Family Dental Care at <strong>Dr Ashish Bhagat Dental Clinic (Sambodhi Dental) Ranchi</strong>. Instant treatment guidance aur 30-second WhatsApp slot booking.
+        </p>
+        <div class="mt-5 flex flex-wrap gap-2.5">
+          <a href="#book" class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-sm">Book on WhatsApp</a>
+          <a href="#ai-desk" class="bg-white hover:bg-slate-100 text-teal-800 border border-teal-200 font-semibold text-sm px-5 py-2.5 rounded-xl">Try AI Receptionist</a>
+        </div>
+      </div>
+      <div class="relative rounded-2xl overflow-hidden shadow-lg border border-teal-100 bg-gradient-to-br from-teal-700 to-emerald-600 aspect-[4/3]">
+        <img src="../assets/dental/hero.jpg" alt="Dr Ashish Bhagat Dental Clinic (Sambodhi Dental) Ranchi" onerror="this.src='../assets/dental/hero.jpg';this.onerror=function(){this.style.display='none'}" class="w-full h-full object-cover" />
+        <div class="absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur px-3.5 py-2 rounded-xl shadow flex items-center justify-between text-xs">
+          <span class="font-bold text-slate-900 truncate">Dr Ashish Bhagat Dental Clinic (Sambodhi Dental) Ranchi</span>
+          <span class="shrink-0 text-emerald-700 font-semibold">100% Sterilized</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ai-desk" class="px-4 py-5">
+    <div class="max-w-4xl mx-auto bg-white rounded-2xl border border-teal-200 shadow-md overflow-hidden">
+      <div class="bg-teal-800 text-white px-4 py-3 flex items-center justify-between">
+        <div>
+          <div class="font-bold text-sm">24/7 AI Dental Receptionist (Live Demo)</div>
+          <div class="text-xs text-teal-100">Handles patient queries &amp; books slots even after clinic hours</div>
+        </div>
+        <span class="text-[11px] bg-emerald-500/20 border border-emerald-300/40 text-emerald-100 px-2 py-0.5 rounded-full">Online</span>
+      </div>
+      <div id="chatBox" class="p-4 h-64 overflow-y-auto space-y-3 bg-slate-50 chat-scroll text-sm"></div>
+      <div class="px-3 py-2 bg-white border-t border-slate-100 flex flex-wrap gap-1.5">
+        <button onclick="askAI('Root Canal & Tooth Pain')" class="text-xs bg-teal-50 hover:bg-teal-100 text-teal-800 px-3 py-1.5 rounded-full border border-teal-200">Tooth Pain / RCT</button>
+        <button onclick="askAI('Braces & Dental Implants')" class="text-xs bg-teal-50 hover:bg-teal-100 text-teal-800 px-3 py-1.5 rounded-full border border-teal-200">Braces &amp; Implants</button>
+        <button onclick="askAI('Clinic Timings & Fees')" class="text-xs bg-teal-50 hover:bg-teal-100 text-teal-800 px-3 py-1.5 rounded-full border border-teal-200">Timings &amp; Fees</button>
+        <button onclick="askAI('Book Appointment')" class="text-xs bg-emerald-50 hover:bg-emerald-100 text-emerald-800 px-3 py-1.5 rounded-full border border-emerald-200 font-medium">Book Slot</button>
+      </div>
+      <form onsubmit="handleChatSubmit(event)" class="p-2.5 bg-white border-t border-slate-200 flex gap-2">
+        <input id="chatInput" type="text" placeholder="Ask about RCT, braces, timing, fees..." class="flex-1 text-sm border border-slate-300 rounded-xl px-3 py-2 focus:outline-none focus:border-teal-600" />
+        <button type="submit" class="bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold px-4 py-2 rounded-xl">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="px-4 py-5">
+    <div class="max-w-4xl mx-auto">
+      <h3 class="text-lg font-bold text-slate-900 mb-3">Specialized Dental Treatments</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+          <div class="h-36 bg-gradient-to-r from-teal-600 to-cyan-600 overflow-hidden">
+            <img src="../assets/dental/rct.jpg" loading="lazy" alt="Root Canal" onerror="this.style.display='none'" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4">
+            <h4 class="font-bold text-slate-900">Painless Root Canal (RCT)</h4>
+            <p class="text-xs text-slate-600 mt-1">Single-sitting rotary RCT &amp; zirconia crowns for fast, gentle tooth pain relief.</p>
+            <button onclick="waEnquire('Painless Root Canal (RCT)')" class="mt-3 text-xs font-semibold text-teal-700 hover:underline">Enquire on WhatsApp &rarr;</button>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+          <div class="h-36 bg-gradient-to-r from-emerald-600 to-teal-600 overflow-hidden">
+            <img src="../assets/dental/braces.jpg" loading="lazy" alt="Braces" onerror="this.style.display='none'" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4">
+            <h4 class="font-bold text-slate-900">Braces &amp; Clear Aligners</h4>
+            <p class="text-xs text-slate-600 mt-1">Metal, ceramic &amp; invisible aligners tailored for teens and working adults.</p>
+            <button onclick="waEnquire('Braces & Clear Aligners')" class="mt-3 text-xs font-semibold text-teal-700 hover:underline">Enquire on WhatsApp &rarr;</button>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+          <div class="h-36 bg-gradient-to-r from-cyan-700 to-teal-700 overflow-hidden">
+            <img src="../assets/dental/implants.jpg" loading="lazy" alt="Dental Implants" onerror="this.style.display='none'" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4">
+            <h4 class="font-bold text-slate-900">Dental Implants &amp; Bridges</h4>
+            <p class="text-xs text-slate-600 mt-1">Long-lasting, natural-looking fixed teeth replacement with digital precision.</p>
+            <button onclick="waEnquire('Dental Implants')" class="mt-3 text-xs font-semibold text-teal-700 hover:underline">Enquire on WhatsApp &rarr;</button>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+          <div class="h-36 bg-gradient-to-r from-teal-500 to-emerald-600 overflow-hidden">
+            <img src="../assets/dental/cleaning.jpg" loading="lazy" alt="Scaling and Whitening" onerror="this.style.display='none'" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4">
+            <h4 class="font-bold text-slate-900">Scaling, Whitening &amp; Kids Care</h4>
+            <p class="text-xs text-slate-600 mt-1">Ultrasonic gum cleaning, smile brightening, and gentle pediatric checkups.</p>
+            <button onclick="waEnquire('Cleaning / Checkup')" class="mt-3 text-xs font-semibold text-teal-700 hover:underline">Enquire on WhatsApp &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="px-4 py-5">
+    <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-bold text-slate-900">30-Second Slot Booking</h3>
+        <p class="text-xs text-slate-500 mt-0.5">Select your concern to send a pre-filled booking directly to the clinic.</p>
+        <form onsubmit="submitBooking(event)" class="mt-4 space-y-3">
+          <input id="pName" required placeholder="Patient Name" class="w-full text-sm border border-slate-300 rounded-xl px-3.5 py-2.5" />
+          <select id="pService" class="w-full text-sm border border-slate-300 rounded-xl px-3.5 py-2.5 bg-white">
+            <option>Dental Checkup / Tooth Pain</option>
+            <option>Root Canal (RCT)</option>
+            <option>Braces / Clear Aligners</option>
+            <option>Dental Implants / Crown</option>
+            <option>Cleaning / Scaling / Whitening</option>
+          </select>
+          <select id="pSlot" class="w-full text-sm border border-slate-300 rounded-xl px-3.5 py-2.5 bg-white">
+            <option>Morning (10:00 AM - 1:30 PM)</option>
+            <option>Evening (4:30 PM - 8:00 PM)</option>
+            <option>Urgent Pain - Earliest Today</option>
+          </select>
+          <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm py-3 rounded-xl">
+            Confirm Appointment on WhatsApp
+          </button>
+        </form>
+      </div>
+
+      <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">Clinic Info &amp; Location</h3>
+          <ul class="mt-3 space-y-2.5 text-sm text-slate-600">
+            <li><strong class="text-slate-800">Clinic:</strong> Dr Ashish Bhagat Dental Clinic (Sambodhi Dental) Ranchi</li>
+            <li><strong class="text-slate-800">Address:</strong> Dr Ashish Bhagat Dental Clinic (Sambodhi Dental) Ranchi, Sahay Tower, Kutchery Rd, near Raj residency, beside Dr. Ajit Sahay, Ahirtoli, Ranchi, Jharkhand 834001</li>
+            <li><strong class="text-slate-800">Hours:</strong> Mon–Sat, 10:00 AM – 8:00 PM</li>
+            <li><strong class="text-slate-800">Phone:</strong> +91 79013 69999</li>
+          </ul>
+        </div>
+        <div class="mt-5 flex gap-2">
+          <a href="https://www.google.com/maps?cid=645390295528412906" target="_blank" class="flex-1 text-center bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs py-2.5 rounded-xl">Open Google Maps</a>
+          <a href="tel:+917901369999" class="flex-1 text-center bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs py-2.5 rounded-xl">Call Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center text-xs text-slate-500 px-4 py-6">
+    Concept Preview crafted by <strong class="text-slate-700">WebCraft Pro</strong> • AI Receptionist, Local SEO &amp; WhatsApp Automation Demo
+  </footer>
+
+  <div class="fixed bottom-0 inset-x-0 bg-white border-t border-slate-200 p-2.5 flex gap-2 sm:hidden z-40">
+    <a href="tel:+917901369999" class="flex-1 text-center bg-slate-900 text-white font-semibold text-sm py-2.5 rounded-xl">Call Clinic</a>
+    <a href="#book" class="flex-1 text-center bg-emerald-600 text-white font-semibold text-sm py-2.5 rounded-xl">WhatsApp Book</a>
+  </div>
+  <script>
+    const D = document.body.dataset;
+    const chatBox = document.getElementById("chatBox");
+
+    function waUrl(text) {
+      return `https://wa.me/${D.phone}?text=${encodeURIComponent(text)}`;
+    }
+    function waEnquire(service) {
+      window.open(waUrl(`Namaste ${D.name}, mujhe ${service} ke bare mein details aur appointment slot chahiye.`), "_blank");
+    }
+    function submitBooking(e) {
+      e.preventDefault();
+      const n = document.getElementById("pName").value.trim();
+      const s = document.getElementById("pService").value;
+      const t = document.getElementById("pSlot").value;
+      window.open(waUrl(`Namaste ${D.name}, mera naam ${n} hai. Mujhe "${s}" ke liye appointment book karna hai. Preferred slot: ${t}.`), "_blank");
+    }
+    function addMsg(html, isUser = false) {
+      const wrap = document.createElement("div");
+      wrap.className = isUser ? "flex justify-end" : "flex justify-start";
+      wrap.innerHTML = `<div class="${isUser
+        ? "bg-teal-700 text-white rounded-2xl rounded-br-sm"
+        : "bg-white border border-slate-200 text-slate-700 rounded-2xl rounded-bl-sm"} px-3.5 py-2.5 max-w-[85%] shadow-xs leading-relaxed">${html}</div>`;
+      chatBox.appendChild(wrap);
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+    function getAIReply(q) {
+      const t = q.toLowerCase();
+      if (t.includes("rct") || t.includes("root") || t.includes("pain") || t.includes("dard")) {
+        return `<strong>Painless Root Canal &amp; Pain Relief:</strong> ${D.name} mein modern rotary RCT aur emergency tooth-pain care available hai. Exact estimate doctor checkup ke baad confirm karte hain.<br><a href="${waUrl(`Namaste ${D.name}, mujhe tooth pain / RCT ke liye earliest slot chahiye.`)}" target="_blank" class="inline-block mt-2 text-xs font-semibold bg-emerald-600 text-white px-3 py-1.5 rounded-lg">Book Pain-Relief Slot &rarr;</a>`;
+      }
+      if (t.includes("brace") || t.includes("implant") || t.includes("aligner") || t.includes("crown")) {
+        return `<strong>Braces, Aligners &amp; Implants:</strong> Hum metal/ceramic braces, clear aligners aur permanent dental implants ke liye personalized consultation dete hain.<br><a href="${waUrl(`Namaste ${D.name}, mujhe Braces / Dental Implants consultation book karna hai.`)}" target="_blank" class="inline-block mt-2 text-xs font-semibold bg-emerald-600 text-white px-3 py-1.5 rounded-lg">Book Consultation &rarr;</a>`;
+      }
+      if (t.includes("time") || t.includes("timing") || t.includes("open") || t.includes("fee") || t.includes("cost") || t.includes("price") || t.includes("sunday")) {
+        return `<strong>Timings &amp; Consultation:</strong> Clinic Mon–Sat (10:00 AM – 8:00 PM) open rehta hai (${D.address}). Consultation aur treatment charges case ke hisaab se transparent rakhe jaate hain.<br><a href="${waUrl(`Namaste ${D.name}, kya aap aaj ki timings aur consultation fee confirm kar sakte hain?`)}" target="_blank" class="inline-block mt-2 text-xs font-semibold bg-teal-700 text-white px-3 py-1.5 rounded-lg">Confirm on WhatsApp &rarr;</a>`;
+      }
+      if (t.includes("book") || t.includes("slot") || t.includes("appoint")) {
+        return `Aap 30 second mein apna slot lock kar sakte hain — neeche <strong>Slot Booking Form</strong> bharein ya seedha WhatsApp button dabayein.<br><a href="#book" class="inline-block mt-2 text-xs font-semibold bg-emerald-600 text-white px-3 py-1.5 rounded-lg">Jump to Booking Form &darr;</a>`;
+      }
+      return `Dhanyavaad! Main ${D.name} ka 24/7 AI Assistant hoon. Aapki enquiry humari team tak pahunchane ke liye neeche tap karein ya apna preferred time batayein.<br><a href="${waUrl(`Namaste ${D.name}, meri query hai:${q}`)}" target="_blank" class="inline-block mt-2 text-xs font-semibold bg-emerald-600 text-white px-3 py-1.5 rounded-lg">Send Query on WhatsApp &rarr;</a>`;
+    }
+    function askAI(text) {
+      addMsg(text, true);
+      setTimeout(() => addMsg(getAIReply(text), false), 450);
+    }
+    function handleChatSubmit(e) {
+      e.preventDefault();
+      const inp = document.getElementById("chatInput");
+      const val = inp.value.trim();
+      if (!val) return;
+      inp.value = "";
+      askAI(val);
+    }
+    addMsg(`Namaste! Main <strong>${D.name}</strong> ka 24/7 AI Receptionist hoon. Treatment, timing, fees ya appointment ke liye neeche option tap karein ya apna sawaal likhein.`);
+  </script>
+</body>
+</html>
