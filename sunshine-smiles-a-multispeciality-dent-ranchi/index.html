@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SUNSHINE SMILES - a multispeciality Dental clinic and Implant centre • Smart Clinic App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * { -webkit-tap-highlight-color: transparent; }
+    body { font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .tab-view { display: none; animation: fadeIn .18s ease-out; }
+    .tab-view.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    .sheet-bg { transition: opacity .2s ease; }
+    .sheet-card { transition: transform .24s cubic-bezier(.22,1,.36,1); }
+    .dot-bounce { animation: bounceDot 1.2s infinite ease-in-out; }
+    .dot-bounce:nth-child(2) { animation-delay: .15s; }
+    .dot-bounce:nth-child(3) { animation-delay: .3s; }
+    @keyframes bounceDot { 0%,80%,100% { transform: scale(.6); opacity: .4; } 40% { transform: scale(1); opacity: 1; } }
+  </style>
+</head>
+<body class="bg-slate-200/80 text-slate-900 antialiased"
+  data-name="SUNSHINE SMILES - a multispeciality Dental clinic and Implant centre" data-phone="916020999999" data-phone-display="+91 60209 99999"
+  data-city="Ranchi" data-area="kishore ganj" data-address="SUNSHINE SMILES - a multispeciality Dental clinic and Implant centre, Opposite b.m heights building,near shree shyam mandir,kishore ganj, chowk, Harmu Rd, Ranchi, Jharkhand 834001"
+  data-leader="Senior Dental Care Team" data-leader-role="Chief Doctor &amp; Care Desk"
+  data-rating="Top Rated • Ranchi" data-hours="Mon–Sat, 10:00 AM – 8:00 PM"
+  data-tagline="Trusted dental &amp; implant care in Kishore Ganj, Ranchi" data-ai-welcome="Namaste! Sunshine Smiles, Kishore Ganj mein swagat hai. Dental checkup ya implant ke baare mein poochhein, main help ke liye hoon!"
+  data-agency="WebCraft Pro" data-source-link="https://www.google.com/maps?cid=4429478637898786821">
+
+<div class="max-w-[460px] mx-auto min-h-screen bg-[#F6F8FB] shadow-2xl relative pb-24">
+
+  <!-- Native Top App Bar -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200/80 px-4 py-3 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <div class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center shrink-0 shadow-xs">
+        <svg class="w-5 h-5 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+      </div>
+      <div class="min-w-0">
+        <h1 class="text-[14px] font-bold text-slate-900 truncate leading-tight">SUNSHINE SMILES - a multispeciality Dental clinic and Implant centre</h1>
+        <div class="flex items-center gap-1.5 text-[11px] text-slate-500 mt-0.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></span>
+          <span class="truncate">kishore ganj, Ranchi • Top Rated • Ranchi</span>
+        </div>
+      </div>
+    </div>
+    <a href="tel:+916020999999" class="w-9 h-9 rounded-full bg-teal-50 text-teal-700 border border-teal-100 flex items-center justify-center shrink-0 active:scale-95 transition" aria-label="Call Clinic">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+    </a>
+  </header>
+
+  <!-- TAB 1: HOME -->
+  <main id="tab-home" class="tab-view active px-4 pt-4 space-y-5">
+    <!-- Hero Clinic Card -->
+    <div class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-teal-800 to-slate-900 shadow-lg aspect-[16/10]">
+      <img src="../assets/dental/hero.jpg?v=3" alt="SUNSHINE SMILES - a multispeciality Dental clinic and Implant centre" onerror="this.src='../assets/dental/hero.jpg?v=3';this.onerror=function(){this.style.display='none'}" class="w-full h-full object-cover opacity-90" />
+      <div class="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-900/40 to-transparent"></div>
+      <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+        <span class="inline-flex items-center gap-1.5 bg-white/95 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-semibold text-slate-800 shadow-xs">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span> 24/7 AI Care Desk
+        </span>
+        <span class="bg-slate-950/75 backdrop-blur text-amber-300 border border-white/15 px-2.5 py-1 rounded-full text-[11px] font-bold">
+          Top Rated • Ranchi
+        </span>
+      </div>
+      <div class="absolute bottom-3.5 left-4 right-4 text-white">
+        <h2 class="text-lg font-extrabold leading-snug line-clamp-1">SUNSHINE SMILES - a multispeciality Dental clinic and Implant centre</h2>
+        <p class="text-[12px] text-slate-200/95 line-clamp-1 mt-0.5">Trusted dental &amp; implant care in Kishore Ganj, Ranchi</p>
+        <div class="mt-3 flex gap-2">
+          <button onclick="goTab('book')" class="flex-1 bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-xs py-2.5 rounded-xl active:scale-[.98] transition">Book Appointment</button>
+          <button onclick="goTab('ai')" class="px-3.5 bg-white/15 hover:bg-white/25 backdrop-blur border border-white/25 text-white font-semibold text-xs py-2.5 rounded-xl active:scale-[.98] transition">Ask AI</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Personalized Specialist / Clinic Lead Card -->
+    <div class="bg-white rounded-2xl border border-slate-200/80 p-3.5 flex items-center justify-between gap-3 shadow-2xs">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-11 h-11 rounded-2xl bg-teal-700 text-white font-extrabold text-sm flex items-center justify-center shrink-0">
+          SD
+        </div>
+        <div class="min-w-0">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-teal-700">Chief Doctor &amp; Care Desk</div>
+          <div class="text-[13px] font-bold text-slate-900 truncate">Senior Dental Care Team</div>
+          <div class="text-[11px] text-slate-500 truncate">kishore ganj, Ranchi • Verified Clinic Desk</div>
+        </div>
+      </div>
+      <button onclick="goTab('book')" class="shrink-0 bg-slate-900 text-white text-[11px] font-bold px-3 py-2 rounded-xl active:scale-95 transition">Consult</button>
+    </div>
+
+    <!-- 4 Native Quick Actions -->
+    <div class="grid grid-cols-4 gap-2.5">
+      <button onclick="goTab('book')" class="bg-white rounded-2xl p-3 border border-slate-200/80 flex flex-col items-center gap-1.5 active:scale-95 transition">
+        <div class="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg></div>
+        <span class="text-[11px] font-semibold text-slate-700">Slots</span>
+      </button>
+      <button onclick="goTab('ai')" class="bg-white rounded-2xl p-3 border border-slate-200/80 flex flex-col items-center gap-1.5 active:scale-95 transition">
+        <div class="w-9 h-9 rounded-xl bg-sky-50 text-sky-700 flex items-center justify-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 9.75a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375m-13.5 3.01c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.184-4.183a1.14 1.14 0 01.778-.332 48.294 48.294 0 005.83-.498c1.585-.233 2.708-1.626 2.708-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"/></svg></div>
+        <span class="text-[11px] font-semibold text-slate-700">AI Help</span>
+      </button>
+      <a href="https://www.google.com/maps?cid=4429478637898786821" target="_blank" class="bg-white rounded-2xl p-3 border border-slate-200/80 flex flex-col items-center gap-1.5 active:scale-95 transition">
+        <div class="w-9 h-9 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg></div>
+        <span class="text-[11px] font-semibold text-slate-700">Maps</span>
+      </a>
+      <a href="tel:+916020999999" class="bg-white rounded-2xl p-3 border border-slate-200/80 flex flex-col items-center gap-1.5 active:scale-95 transition">
+        <div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg></div>
+        <span class="text-[11px] font-semibold text-slate-700">Call</span>
+      </a>
+    </div>
+
+    <!-- Horizontal Swipe Treatments -->
+    <div>
+      <div class="flex items-center justify-between mb-2.5">
+        <h3 class="text-[15px] font-bold text-slate-900">Popular Treatments</h3>
+        <button onclick="goTab('services')" class="text-xs font-semibold text-teal-700">See all</button>
+      </div>
+      <div id="homeCarousel" class="flex gap-3 overflow-x-auto no-scrollbar pb-1 -mx-4 px-4"></div>
+    </div>
+
+    <!-- AI Receptionist Promo Card -->
+    <div onclick="goTab('ai')" class="cursor-pointer bg-slate-900 text-white rounded-3xl p-4 flex items-center justify-between gap-3 shadow-md active:scale-[.99] transition">
+      <div>
+        <div class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-teal-300 bg-teal-500/15 px-2 py-0.5 rounded-full">24/7 AI Receptionist</div>
+        <h4 class="text-sm font-bold mt-1.5">Tooth pain, fees, or slot query?</h4>
+        <p class="text-[12px] text-slate-300 mt-0.5">Instant answers &amp; WhatsApp confirmation for kishore ganj patients.</p>
+      </div>
+      <div class="w-11 h-11 rounded-2xl bg-teal-500 text-slate-950 flex items-center justify-center shrink-0">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+      </div>
+    </div>
+
+    <!-- Personalized Clinic Highlights -->
+    <div class="bg-white rounded-3xl border border-slate-200/80 divide-y divide-slate-100">
+      <div class="p-3.5 flex items-center gap-3">
+        <div class="w-8 h-8 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center font-bold text-xs shrink-0">01</div>
+        <div><div class="text-[13px] font-bold text-slate-900">Multispeciality Dental Care</div><div class="text-[11px] text-slate-500">Root canals, braces, and smile care under one roof</div></div>
+      </div>
+      <div class="p-3.5 flex items-center gap-3">
+        <div class="w-8 h-8 rounded-xl bg-sky-50 text-sky-700 flex items-center justify-center font-bold text-xs shrink-0">02</div>
+        <div><div class="text-[13px] font-bold text-slate-900">Dedicated Implant Centre</div><div class="text-[11px] text-slate-500">Precision dental implants for a natural, lasting smile</div></div>
+      </div>
+      <div class="p-3.5 flex items-center gap-3">
+        <div class="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center font-bold text-xs shrink-0">03</div>
+        <div><div class="text-[13px] font-bold text-slate-900">Easy Access in Kishore Ganj</div><div class="text-[11px] text-slate-500">Hygienic clinic &amp; gentle care right here in Ranchi</div></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- TAB 2: SERVICES -->
+  <section id="tab-services" class="tab-view px-4 pt-4 space-y-4">
+    <div>
+      <h2 class="text-lg font-extrabold text-slate-900">Dental Treatments</h2>
+      <p class="text-xs text-slate-500">Tap any procedure at SUNSHINE SMILES - a multispeciality Dental clinic and Implant centre for details or slot booking</p>
+    </div>
+    <div id="catFilters" class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+      <button onclick="filterServices('all', this)" class="cat-btn bg-slate-900 text-white text-xs font-semibold px-3.5 py-1.5 rounded-full shrink-0">All</button>
+      <button onclick="filterServices('pain', this)" class="cat-btn bg-white text-slate-600 border border-slate-200 text-xs font-semibold px-3.5 py-1.5 rounded-full shrink-0">Pain &amp; RCT</button>
+      <button onclick="filterServices('smile', this)" class="cat-btn bg-white text-slate-600 border border-slate-200 text-xs font-semibold px-3.5 py-1.5 rounded-full shrink-0">Braces &amp; Smile</button>
+      <button onclick="filterServices('implants', this)" class="cat-btn bg-white text-slate-600 border border-slate-200 text-xs font-semibold px-3.5 py-1.5 rounded-full shrink-0">Implants &amp; Care</button>
+    </div>
+    <div id="serviceList" class="space-y-3"></div>
+  </section>
+
+  <!-- TAB 3: AI DESK -->
+  <section id="tab-ai" class="tab-view px-3 pt-3">
+    <div class="bg-white rounded-3xl border border-slate-200/80 shadow-xs flex flex-col h-[calc(100dvh-165px)] min-h-[430px] overflow-hidden">
+      <div class="px-4 py-3 border-b border-slate-100 flex items-center justify-between bg-slate-50/70">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-slate-900 text-teal-400 flex items-center justify-center font-bold text-xs">AI</div>
+          <div>
+            <div class="text-[13px] font-bold text-slate-900">SUNSHINE SMILES - a multispeciality Dental clinic and Implant centre • AI Desk</div>
+            <div class="text-[11px] text-emerald-600 font-medium flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Replies instantly 24/7</div>
+          </div>
+        </div>
+        <button onclick="resetChat()" class="text-[11px] font-semibold text-slate-500 hover:text-slate-800">Reset</button>
+      </div>
+      <div id="chatMessages" class="flex-1 overflow-y-auto p-3.5 space-y-3 bg-[#F6F8FB] text-[13px]"></div>
+      <div class="px-3 py-2 bg-white border-t border-slate-100 flex gap-1.5 overflow-x-auto no-scrollbar">
+        <button onclick="askAI('Tooth pain / Root Canal')" class="shrink-0 text-[11px] font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 px-3 py-1.5 rounded-full">Tooth Pain / RCT</button>
+        <button onclick="askAI('Braces & Aligners')" class="shrink-0 text-[11px] font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 px-3 py-1.5 rounded-full">Braces &amp; Aligners</button>
+        <button onclick="askAI('Dental Implants')" class="shrink-0 text-[11px] font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 px-3 py-1.5 rounded-full">Implants</button>
+        <button onclick="askAI('Clinic timings & location')" class="shrink-0 text-[11px] font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 px-3 py-1.5 rounded-full">Timings &amp; Address</button>
+      </div>
+      <form onsubmit="sendChat(event)" class="p-2.5 bg-white border-t border-slate-200/80 flex gap-2">
+        <input id="chatInput" type="text" placeholder="Ask about RCT, braces, timings..." class="flex-1 text-xs bg-slate-100 rounded-full px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-teal-500/40" />
+        <button type="submit" class="w-10 h-10 rounded-full bg-slate-900 text-white flex items-center justify-center shrink-0 active:scale-95 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- TAB 4: BOOK APPOINTMENT -->
+  <section id="tab-book" class="tab-view px-4 pt-4 space-y-4">
+    <div>
+      <h2 class="text-lg font-extrabold text-slate-900">Book Your Visit</h2>
+      <p class="text-xs text-slate-500">Pick a date &amp; time slot — confirms directly on WhatsApp</p>
+    </div>
+
+    <div class="bg-white rounded-3xl border border-slate-200/80 p-4 space-y-4">
+      <div>
+        <label class="text-[11px] font-bold uppercase tracking-wider text-slate-400">1. Select Date</label>
+        <div id="dateStrip" class="mt-2 grid grid-cols-6 gap-1.5"></div>
+      </div>
+
+      <div>
+        <label class="text-[11px] font-bold uppercase tracking-wider text-slate-400">2. Select Time Slot</label>
+        <div id="slotGrid" class="mt-2 grid grid-cols-3 gap-2"></div>
+      </div>
+
+      <form onsubmit="confirmBooking(event)" class="space-y-3 pt-1">
+        <div>
+          <label class="text-[11px] font-bold uppercase tracking-wider text-slate-400">3. Treatment &amp; Details</label>
+          <select id="bookService" class="mt-1.5 w-full text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-3 focus:outline-none focus:border-teal-600"></select>
+        </div>
+        <input id="bookName" required placeholder="Patient Full Name" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-3 focus:outline-none focus:border-teal-600" />
+        <input id="bookNote" placeholder="Any pain or note (optional)" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-3 focus:outline-none focus:border-teal-600" />
+        <button type="submit" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3.5 rounded-2xl shadow-md active:scale-[.99] transition flex items-center justify-center gap-2">
+          <span>Confirm Slot on WhatsApp</span>
+          <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+        </button>
+      </form>
+    </div>
+
+    <div class="bg-white rounded-3xl border border-slate-200/80 p-4 space-y-2.5 text-xs text-slate-600">
+      <div class="text-sm font-bold text-slate-900">SUNSHINE SMILES - a multispeciality Dental clinic and Implant centre</div>
+      <div><span class="font-semibold text-slate-800">Address:</span> SUNSHINE SMILES - a multispeciality Dental clinic and Implant centre, Opposite b.m heights building,near shree shyam mandir,kishore ganj, chowk, Harmu Rd, Ranchi, Jharkhand 834001</div>
+      <div><span class="font-semibold text-slate-800">Hours:</span> Mon–Sat, 10:00 AM – 8:00 PM</div>
+      <div><span class="font-semibold text-slate-800">Phone:</span> +91 60209 99999</div>
+      <div class="pt-2 flex gap-2">
+        <a href="https://www.google.com/maps?cid=4429478637898786821" target="_blank" class="flex-1 text-center bg-slate-100 text-slate-800 font-semibold py-2.5 rounded-xl">Google Maps</a>
+        <a href="tel:+916020999999" class="flex-1 text-center bg-teal-600 text-white font-semibold py-2.5 rounded-xl">Call Clinic</a>
+      </div>
+    </div>
+
+    <div class="text-center text-[11px] text-slate-400 pb-2">
+      Smart Clinic App Concept by <span class="font-semibold text-slate-600">WebCraft Pro</span>
+    </div>
+  </section>
+
+  <!-- Slide-Up Treatment Bottom Sheet -->
+  <div id="sheetWrap" onclick="closeSheet()" class="fixed inset-0 z-50 bg-slate-950/50 backdrop-blur-[2px] hidden items-end justify-center sheet-bg">
+    <div onclick="event.stopPropagation()" id="sheetCard" class="w-full max-w-[460px] bg-white rounded-t-[28px] p-5 pb-7 shadow-2xl translate-y-full sheet-card">
+      <div class="w-10 h-1 bg-slate-300 rounded-full mx-auto mb-4"></div>
+      <div id="sheetBody"></div>
+    </div>
+  </div>
+
+  <!-- Fixed Native Bottom Tab Bar -->
+  <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[460px] bg-white/95 backdrop-blur-md border-t border-slate-200/90 px-2 py-2 grid grid-cols-4 z-40">
+    <button onclick="goTab('home')" data-nav="home" class="nav-btn flex flex-col items-center gap-1 py-1 text-teal-700">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"/></svg>
+      <span class="text-[10px] font-bold">Home</span>
+    </button>
+    <button onclick="goTab('services')" data-nav="services" class="nav-btn flex flex-col items-center gap-1 py-1 text-slate-400">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg>
+      <span class="text-[10px] font-bold">Services</span>
+    </button>
+    <button onclick="goTab('ai')" data-nav="ai" class="nav-btn relative flex flex-col items-center gap-1 py-1 text-slate-400">
+      <span class="w-2 h-2 rounded-full bg-emerald-500 absolute top-1 right-6"></span>
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"/></svg>
+      <span class="text-[10px] font-bold">AI Desk</span>
+    </button>
+    <button onclick="goTab('book')" data-nav="book" class="nav-btn flex flex-col items-center gap-1 py-1 text-slate-400">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
+      <span class="text-[10px] font-bold">Book</span>
+    </button>
+  </nav>
+</div>
+
+<script>
+const D = document.body.dataset;
+const esc = s => String(s || "").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const waUrl = msg => `https://wa.me/${D.phone}?text=${encodeURIComponent(msg)}`;
+
+const SERVICES = [
+  { id:"rct", cat:"pain", title:"Painless Root Canal (RCT)", tag:"Single Sitting", time:"45 min", img:"../assets/dental/rct.jpg?v=3",
+    desc:"Modern rotary endodontics & digital X-ray for gentle, fast relief from severe toothache and infection.",
+    points:["Painless local anesthesia","Zirconia & porcelain crown options","Same-day emergency slots"] },
+  { id:"braces", cat:"smile", title:"Braces & Clear Aligners", tag:"Orthodontics", time:"30 min consult", img:"../assets/dental/braces.jpg?v=3",
+    desc:"Metal, ceramic, and nearly invisible clear aligners designed for teens and working professionals.",
+    points:["Custom smile alignment plan","Flexible monthly visits","Clear invisible tray options"] },
+  { id:"implants", cat:"implants", title:"Dental Implants & Crowns", tag:"Fixed Teeth", time:"40 min consult", img:"../assets/dental/implants.jpg?v=3",
+    desc:"Permanent, natural-looking titanium implants and bridges that restore full chewing confidence.",
+    points:["Biocompatible fixed replacement","Matches natural tooth shade","Long-term durability"] },
+  { id:"cleaning", cat:"implants", title:"Scaling, Whitening & Kids", tag:"Preventive", time:"30 min", img:"../assets/dental/cleaning.jpg?v=3",
+    desc:"Ultrasonic plaque removal, safe enamel whitening, and gentle pediatric checkups for the whole family.",
+    points:["Removes tartar & gum bleeding","Gentle painless ultrasonic scaler","6-month preventive checkup"] }
+];
+
+const SLOTS = ["10:30 AM", "11:30 AM", "12:30 PM", "05:00 PM", "06:00 PM", "07:00 PM"];
+let selectedDate = "", selectedSlot = SLOTS[0];
+
+function goTab(name) {
+  document.querySelectorAll(".tab-view").forEach(v => v.classList.remove("active"));
+  document.getElementById("tab-" + name).classList.add("active");
+  document.querySelectorAll(".nav-btn").forEach(b => {
+    const on = b.dataset.nav === name;
+    b.classList.toggle("text-teal-700", on);
+    b.classList.toggle("text-slate-400", !on);
+  });
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function renderHomeCarousel() {
+  document.getElementById("homeCarousel").innerHTML = SERVICES.map(s => `
+    <div onclick="openSheet('${s.id}')" class="cursor-pointer w-[210px] shrink-0 bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-xs active:scale-[.98] transition">
+      <div class="h-28 bg-gradient-to-br from-teal-700 to-slate-800 relative overflow-hidden">
+        <img src="${s.img}" loading="lazy" onerror="this.style.display='none'" class="w-full h-full object-cover" />
+        <span class="absolute top-2 left-2 bg-white/95 text-slate-800 text-[10px] font-bold px-2 py-0.5 rounded-full">${s.tag}</span>
+      </div>
+      <div class="p-3">
+        <div class="text-[13px] font-bold text-slate-900 line-clamp-1">${s.title}</div>
+        <div class="text-[11px] text-slate-500 mt-0.5">${s.time} • Tap for info</div>
+      </div>
+    </div>`).join("");
+}
+
+function renderServices(cat = "all") {
+  const list = cat === "all" ? SERVICES : SERVICES.filter(s => s.cat === cat);
+  document.getElementById("serviceList").innerHTML = list.map(s => `
+    <div onclick="openSheet('${s.id}')" class="cursor-pointer bg-white rounded-2xl border border-slate-200/80 p-3 flex gap-3 items-center active:scale-[.99] transition">
+      <div class="w-20 h-20 rounded-xl bg-gradient-to-br from-teal-700 to-slate-800 overflow-hidden shrink-0">
+        <img src="${s.img}" loading="lazy" onerror="this.style.display='none'" class="w-full h-full object-cover" />
+      </div>
+      <div class="min-w-0 flex-1">
+        <span class="text-[10px] font-bold text-teal-700 bg-teal-50 px-2 py-0.5 rounded-full">${s.tag}</span>
+        <h4 class="text-[13px] font-bold text-slate-900 mt-1 truncate">${s.title}</h4>
+        <p class="text-[11px] text-slate-500 line-clamp-2 mt-0.5">${s.desc}</p>
+      </div>
+    </div>`).join("");
+}
+
+function filterServices(cat, btn) {
+  document.querySelectorAll(".cat-btn").forEach(b => {
+    b.className = "cat-btn bg-white text-slate-600 border border-slate-200 text-xs font-semibold px-3.5 py-1.5 rounded-full shrink-0";
+  });
+  btn.className = "cat-btn bg-slate-900 text-white text-xs font-semibold px-3.5 py-1.5 rounded-full shrink-0";
+  renderServices(cat);
+}
+
+function openSheet(id) {
+  const s = SERVICES.find(x => x.id === id);
+  if (!s) return;
+  document.getElementById("sheetBody").innerHTML = `
+    <div class="h-40 rounded-2xl overflow-hidden bg-gradient-to-br from-teal-700 to-slate-800 mb-3.5">
+      <img src="${s.img}" onerror="this.style.display='none'" class="w-full h-full object-cover" />
+    </div>
+    <span class="text-[11px] font-bold text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-full">${s.tag} • ${s.time}</span>
+    <h3 class="text-lg font-extrabold text-slate-900 mt-2">${s.title}</h3>
+    <p class="text-xs text-slate-600 mt-1 leading-relaxed">${s.desc}</p>
+    <ul class="mt-3 space-y-1.5 text-xs text-slate-700">
+      ${s.points.map(p => `<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-600"></span>${p}</li>`).join("")}
+    </ul>
+    <div class="mt-5 flex gap-2.5">
+      <button onclick="bookThis('${s.title}')" class="flex-1 bg-slate-900 text-white font-bold text-xs py-3.5 rounded-2xl">Select Slot</button>
+      <a href="${waUrl(`Namaste ${D.name}, mujhe ${s.title} ke bare mein details chahiye.`)}" target="_blank" class="px-4 bg-emerald-600 text-white font-bold text-xs py-3.5 rounded-2xl">WhatsApp</a>
+    </div>`;
+  const w = document.getElementById("sheetWrap"), c = document.getElementById("sheetCard");
+  w.classList.remove("hidden"); w.classList.add("flex");
+  requestAnimationFrame(() => c.classList.remove("translate-y-full"));
+}
+
+function closeSheet() {
+  const w = document.getElementById("sheetWrap"), c = document.getElementById("sheetCard");
+  c.classList.add("translate-y-full");
+  setTimeout(() => { w.classList.add("hidden"); w.classList.remove("flex"); }, 220);
+}
+
+function bookThis(title) {
+  closeSheet();
+  document.getElementById("bookService").value = title;
+  goTab("book");
+}
+
+function initScheduler() {
+  const days = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  const mons = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const items = [];
+  for (let i = 0; i < 6; i++) {
+    const dt = new Date(); dt.setDate(dt.getDate() + i);
+    items.push({ label: `${days[dt.getDay()]}, ${dt.getDate()} ${mons[dt.getMonth()]}`, day: i === 0 ? "Today" : days[dt.getDay()], num: dt.getDate() });
+  }
+  selectedDate = items[0].label;
+  const strip = document.getElementById("dateStrip");
+  function paintDates() {
+    strip.innerHTML = items.map(it => {
+      const on = it.label === selectedDate;
+      return `<button type="button" onclick="pickDate('${it.label}')" class="py-2 rounded-2xl border text-center transition ${on ? "bg-slate-900 text-white border-slate-900 shadow-xs" : "bg-slate-50 text-slate-700 border-slate-200"}"><div class="text-[10px] ${on ? "text-teal-300" : "text-slate-400"} font-semibold">${it.day}</div><div class="text-sm font-extrabold mt-0.5">${it.num}</div></button>`;
+    }).join("");
+  }
+  window.pickDate = d => { selectedDate = d; paintDates(); };
+  paintDates();
+
+  const sg = document.getElementById("slotGrid");
+  function paintSlots() {
+    sg.innerHTML = SLOTS.map(t => {
+      const on = t === selectedSlot;
+      return `<button type="button" onclick="pickSlot('${t}')" class="py-2.5 rounded-xl border text-[11px] font-bold transition ${on ? "bg-teal-600 text-white border-teal-600" : "bg-slate-50 text-slate-700 border-slate-200"}">${t}</button>`;
+    }).join("");
+  }
+  window.pickSlot = t => { selectedSlot = t; paintSlots(); };
+  paintSlots();
+
+  const sel = document.getElementById("bookService");
+  sel.innerHTML = ["General Dental Checkup", ...SERVICES.map(s => s.title)].map(x => `<option>${x}</option>`).join("");
+}
+
+function confirmBooking(e) {
+  e.preventDefault();
+  const n = document.getElementById("bookName").value.trim();
+  const s = document.getElementById("bookService").value;
+  const note = document.getElementById("bookNote").value.trim();
+  const msg = `Namaste ${D.name},
+
+*New Appointment Request*
+Patient: ${n}
+Treatment: ${s}
+Date: ${selectedDate}
+Slot: ${selectedSlot}${note ? `
+Note: ${note}` : ""}
+
+Please confirm availability.`;
+  window.open(waUrl(msg), "_blank");
+}
+
+function addBubble(html, user = false) {
+  const box = document.getElementById("chatMessages");
+  const d = document.createElement("div");
+  d.className = user ? "flex justify-end" : "flex justify-start";
+  d.innerHTML = `<div class="${user ? "bg-slate-900 text-white rounded-2xl rounded-br-sm" : "bg-white text-slate-700 border border-slate-200/80 rounded-2xl rounded-bl-sm"} px-3.5 py-2.5 max-w-[85%] leading-relaxed shadow-2xs">${html}</div>`;
+  box.appendChild(d);
+  box.scrollTop = box.scrollHeight;
+  return d;
+}
+
+function aiReply(q) {
+  const t = q.toLowerCase();
+  if (/(rct|root|pain|dard|ache|swell)/.test(t)) {
+    return `<strong>Painless RCT &amp; Emergency Relief</strong><br>${esc(D.name)} (${esc(D.area)}) mein single-sitting rotary RCT aur same-day pain relief slots available hain.<div class="mt-2.5 flex gap-2"><button onclick="bookThis('Painless Root Canal (RCT)')" class="bg-slate-900 text-white text-[11px] font-bold px-3 py-1.5 rounded-lg">Book Urgent Slot</button></div>`;
+  }
+  if (/(brace|align|ortho|teeth|smile)/.test(t)) {
+    return `<strong>Braces &amp; Clear Aligners</strong><br>${esc(D.leader)} ke guidance mein metal, ceramic aur clear aligners consultation available hai.<div class="mt-2.5"><button onclick="bookThis('Braces & Clear Aligners')" class="bg-slate-900 text-white text-[11px] font-bold px-3 py-1.5 rounded-lg">Book Consultation</button></div>`;
+  }
+  if (/(implant|crown|bridge|missing)/.test(t)) {
+    return `<strong>Dental Implants &amp; Crowns</strong><br>Fixed, natural-looking tooth replacement ke liye digital checkup aur transparent plan milta hai.<div class="mt-2.5"><button onclick="bookThis('Dental Implants & Crowns')" class="bg-slate-900 text-white text-[11px] font-bold px-3 py-1.5 rounded-lg">Schedule Checkup</button></div>`;
+  }
+  if (/(time|open|fee|cost|price|address|loc|where)/.test(t)) {
+    return `<strong>Timings &amp; Location</strong><br>${esc(D.hours)}<br>${esc(D.address)}<br>Consultation &amp; treatment estimate checkup ke baad clearly share kiya jata hai.<div class="mt-2.5"><button onclick="goTab('book')" class="bg-teal-600 text-white text-[11px] font-bold px-3 py-1.5 rounded-lg">Pick a Slot</button></div>`;
+  }
+  return `Thanks! Main <strong>${esc(D.name)}</strong> (${esc(D.area)}) ka 24/7 AI Concierge hoon. Aap direct slot select kar sakte hain ya apna sawaal team ko WhatsApp par bhej sakte hain.<div class="mt-2.5 flex gap-2"><button onclick="goTab('book')" class="bg-slate-900 text-white text-[11px] font-bold px-3 py-1.5 rounded-lg">Open Scheduler</button><a href="${waUrl(`Namaste ${D.name}, meri query hai: ${q}`)}" target="_blank" class="bg-emerald-600 text-white text-[11px] font-bold px-3 py-1.5 rounded-lg">WhatsApp</a></div>`;
+}
+
+function askAI(text) {
+  addBubble(esc(text), true);
+  const typing = addBubble(`<span class="inline-flex gap-1 py-1"><span class="w-1.5 h-1.5 rounded-full bg-slate-400 dot-bounce"></span><span class="w-1.5 h-1.5 rounded-full bg-slate-400 dot-bounce"></span><span class="w-1.5 h-1.5 rounded-full bg-slate-400 dot-bounce"></span></span>`, false);
+  setTimeout(() => { typing.remove(); addBubble(aiReply(text), false); }, 550);
+}
+
+function sendChat(e) {
+  e.preventDefault();
+  const inp = document.getElementById("chatInput");
+  const val = inp.value.trim();
+  if (!val) return;
+  inp.value = "";
+  askAI(val);
+}
+
+function resetChat() {
+  document.getElementById("chatMessages").innerHTML = "";
+  addBubble(esc(D.aiWelcome || `Namaste! Welcome to ${D.name}. Main 24/7 AI Concierge hoon — tooth pain, braces, implants ya slot booking ke liye neeche tap karein.`), false);
+}
+
+renderHomeCarousel();
+renderServices("all");
+initScheduler();
+resetChat();
+</script>
+</body>
+</html>
